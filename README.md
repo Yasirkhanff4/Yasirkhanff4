@@ -1,98 +1,108 @@
-# 👋 Hi, I'm Yasir Khan
+![Header](https://capsule-render.vercel.app/api?type=rect&color=0B1220&height=220&section=header&text=YASIR%20KHAN&fontSize=55&fontColor=38BDF8&fontAlignY=42&desc=CYBERSECURITY%20%7C%20SOC%20ANALYST%20%7C%20DEVELOPER&descSize=16&descColor=E2E8F0&descAlignY=65)
 
-![Profile Views](https://komarev.com/ghpvc/?username=Yasirkhanff4&color=blueviolet&style=flat-square)
+# Yasir Khan
 
-![Cybersecurity Banner](https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:203A43&height=200&section=header&text=Yasir%20Khan&fontSize=50&fontColor=00F7FF&animation=fadeIn)
+**Cybersecurity Student · Aspiring SOC Analyst · Security Enthusiast**
 
-### 🔐 Cybersecurity Student | Aspiring SOC Analyst | Developer
-
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00F7FF&width=600&lines=Cybersecurity+Enthusiast;Aspiring+SOC+Analyst;Learning+Defensive+Security;Building+Practical+Projects)
-
----
-
-## 👨‍💻 About Me
-
-I'm a Cybersecurity student at Abdul Wali Khan University Mardan, passionate about cybersecurity, security operations, and building practical technology solutions.
-
-- 🎓 BS Cybersecurity Student (2023–2027)
-- 🔐 Interested in SOC Operations and Blue Team Security
-- 🛡️ Learning Security Monitoring, Threat Detection & Analysis
-- 🧪 Interested in OWASP Top 10 and Web Security Testing
-- 💻 Building practical cybersecurity and software projects
-- 🎯 Working towards becoming a SOC Analyst
+[![GitHub](https://img.shields.io/badge/GitHub-Yasirkhanff4-111827?style=flat-square&logo=github)](https://github.com/Yasirkhanff4)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/yasir-khan-b8422b200/)
+![Profile Views](https://komarev.com/ghpvc/?username=Yasirkhanff4&style=flat-square&color=0EA5E9)
 
 ---
 
-## 🛠️ Skills & Technologies
+## 01 / PROFILE
 
-**Cybersecurity**
+I'm a Cybersecurity undergraduate at Abdul Wali Khan University Mardan, focused on developing practical skills in security operations, threat detection, network security, and web security.
 
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Cisco](https://img.shields.io/badge/Cisco-049FD9?style=for-the-badge&logo=cisco&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+My goal is to build practical security solutions and grow into a professional SOC Analyst.
 
-**Development**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+- 🎓 **Education:** BS Cybersecurity, AWKUM (2023–2027)
+- 🔍 **Career Focus:** SOC Analyst / Blue Team
+- 🛡️ **Interests:** Threat Detection, Incident Response, OWASP Top 10
+- 💻 **Also Building:** Web applications and security projects
+- 📍 **Location:** Pakistan
 
 ---
 
-## 🚀 Featured Projects
+## 02 / TECHNICAL STACK
 
-### 🔐 AI-SOC FYP
-AI-powered Security Operations Center project focused on threat detection, security monitoring and investigation.
-
-[View Project →](https://github.com/Yasirkhanff4/AI-SOC-FYP)
-
-### 🧾 Sher Scrap Dealer
-Digital khata management application for scrap businesses.
-
-[View Project →](https://github.com/Yasirkhanff4/sher-scrap-dealer)
-
-### ☕ CHAI ON
-Modern web application built using React, Vite and Firebase.
-
-[View Project →](https://github.com/Yasirkhanff4/CHAI-ON)
+| Category | Technologies |
+|---|---|
+| Cybersecurity | SOC Fundamentals, Network Security, OWASP Top 10 |
+| Security Tools | Wireshark, Cisco |
+| Programming | JavaScript, HTML, CSS |
+| Frameworks | React |
+| Backend / Database | Firebase |
+| Development Tools | Git, GitHub, VS Code |
+| Learning Platforms | TryHackMe, LetsDefend |
 
 ---
 
-## 🏆 Certifications & Training
+## 03 / SELECTED PROJECTS
+
+### 01. AI-SOC FYP
+**AI-Powered Security Operations Center**
+
+A cybersecurity project focused on security monitoring, threat detection, and AI-assisted investigation.
+
+[Explore Repository →](https://github.com/Yasirkhanff4/AI-SOC-FYP)
+
+### 02. Sher Scrap Dealer
+**Business Management Application**
+
+A digital khata management application designed for scrap dealer business operations.
+
+[Explore Repository →](https://github.com/Yasirkhanff4/sher-scrap-dealer)
+
+### 03. CHAI ON
+**Web Application**
+
+A modern web application developed using React, Vite, and Firebase.
+
+[Explore Repository →](https://github.com/Yasirkhanff4/CHAI-ON)
+
+---
+
+## 04 / CERTIFICATIONS & TRAINING
 
 - EC-Council Certification
-- NAVTTC / PMYSDP Cyber Security (CEH)
-- KPITB Employable Digital Skills – Cyber Security
-- Cisco SOC Training
+- NAVTTC / PMYSDP – Cyber Security (CEH)
+- KPITB – Employable Digital Skills, Cyber Security
+- Cisco – Security Events Data & SOC Analyst Tools
 
 ---
 
-## 📊 GitHub Statistics
+## 05 / GITHUB ANALYTICS
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Yasirkhanff4&show_icons=true&theme=tokyonight&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Yasirkhanff4&show_icons=true&hide_border=true&bg_color=0B1220&title_color=38BDF8&text_color=CBD5E1&icon_color=38BDF8)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Yasirkhanff4&layout=compact&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Yasirkhanff4&layout=compact&hide_border=true&bg_color=0B1220&title_color=38BDF8&text_color=CBD5E1)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=Yasirkhanff4&theme=tokyonight&hide_border=true)
-
----
-
-## 🌐 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/yasir-khan-b8422b200/)
-
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/Yasirkhanff4)
+![Contribution Streak](https://streak-stats.demolab.com?user=Yasirkhanff4&hide_border=true&background=0B1220&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=94A3B8)
 
 ---
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:203A43,100:0F2027&height=100&section=footer)
+## 06 / CONTRIBUTION ACTIVITY
 
-**🔐 Learning Today, Securing Tomorrow.**
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Yasirkhanff4&bg_color=0B1220&color=CBD5E1&line=38BDF8&point=FFFFFF&area=true&hide_border=true)
+
+---
+
+## 07 / CONNECT
+
+| Platform | Link |
+|---|---|
+| GitHub | [Yasirkhanff4](https://github.com/Yasirkhanff4) |
+| LinkedIn | [Yasir Khan](https://www.linkedin.com/in/yasir-khan-b8422b200/) |
+
+---
+
+<p align="center">
+
+**BUILD · LEARN · SECURE**
+
+*Learning today. Building for tomorrow. Securing the digital world.*
+
+</p>
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,100:0EA5E9&height=100&section=footer)
